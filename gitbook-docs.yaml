@@ -1,0 +1,10 @@
+site:
+  title: Обучение за ИТ умения и кариера
+  structure:
+    - type: space
+      key: it-career
+      title: Обучение за ИТ умения и кариера
+      path: it-career
+      default: true
+      content:
+        directory: ./
